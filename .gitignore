@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+temp/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.json
+
+# HuggingFace cache
+.cache/
+models/
+
+# Logs
+*.log

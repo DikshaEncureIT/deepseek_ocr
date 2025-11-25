@@ -1,0 +1,9 @@
+openpyxl
+pandas
+Pillow
+reportlab
+pdf2image
+vllm
+torch
+transformers
+accelerate
